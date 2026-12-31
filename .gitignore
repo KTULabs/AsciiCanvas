@@ -1,0 +1,17 @@
+build/
+build-*/
+cmake-build-*/
+.vscode/
+.idea/
+*.o
+*.a
+*.out
+*.exe
+*.swp
+.DS_Store
+Testing/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
